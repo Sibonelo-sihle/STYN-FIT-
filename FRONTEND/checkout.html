@@ -1,0 +1,13 @@
+<form action="https://sandbox.payfast.co.za/eng/process" method="post">
+  <input type="hidden" name="merchant_id" value="YOUR_MERCHANT_ID">
+  <input type="hidden" name="merchant_key" value="YOUR_MERCHANT_KEY">
+
+  <input type="hidden" name="amount" value="599">
+  <input type="hidden" name="item_name" value="STYN FIT Black Cap">
+
+  <input type="hidden" name="return_url" value="https://your-site.netlify.app/success.html">
+  <input type="hidden" name="cancel_url" value="https://your-site.netlify.app/cancel.html">
+  <input type="hidden" name="notify_url" value="https://your-backend.onrender.com/payfast/notify">
+
+  <button type="submit">Pay Now</button>
+</form>

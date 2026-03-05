@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>STYN FIT</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER / NAV -->
+  <nav class="navbar">
+    <div class="brand">
+      <!-- LOGO IMAGE -->
+      <!--- img src="" alt="STYN FIT Logo" class="logo-i --->
+
+      <!-- BRAND TEXT -->
+      <div class="brand-text">
+        <h1>STYN FIT</h1>
+        <p class="slogan">Defined by fit. Worn with purpose.</p>
+      </div>
+    </div>
+
+    <ul class="nav-links">
+      <li onclick="showSection('home')">Home</li>
+      <li onclick="showSection('shop')">Shop</li>
+      <li onclick="showSection('gallery')">Gallery</li>
+      <li onclick="showSection('about')">About</li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="section active">
+    <h2>Premium fitted caps</h2>
+    <p>Made to order. Built with intention.</p>
+  </section>
+
+  <!-- SHOP -->
+  <section id="shop" class="section">
+    <h2>STYN FIT – Black Fitted Cap</h2>
+    <p>R599</p>
+
+    <select id="size">
+      <option value="7">7</option>
+      <option value="7 1/4">7 1/4</option>
+      <option value="7 1/2">7 1/2</option>
+    </select>
+
+    <button onclick="addToCart()">Add to Cart</button>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <p>Product and lifestyle images coming soon.</p>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About STYN FIT</h2>
+    <p>
+      STYN FIT is a South African streetwear brand focused on
+      identity, confidence, and clean design.
+    </p>
+  </section>
+
+  <script src="js/cart.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>
+
